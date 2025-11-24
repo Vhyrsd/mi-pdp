@@ -1,0 +1,5 @@
+[default]
+entity = vhyrsd_team
+project = mipdp_square
+base_url = https://api.wandb.ai
+
